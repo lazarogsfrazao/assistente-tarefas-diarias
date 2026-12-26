@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Segredos e variáveis locais
+.env
+.env.*
+*.key
+*.pem
+
+# Dados locais e pessoais do usuário (gerados automaticamente ao executar o app)
+tarefas.json
+tasks_diarias.json
+missoes.json
+memory_store.json
+perfil_usuario.json
+config.json
+*.json.bak
+*.json.tmp
+
+# Arquivos temporários de áudio / sistema
+*.mp3
+*.wav
+.DS_Store
+Thumbs.db

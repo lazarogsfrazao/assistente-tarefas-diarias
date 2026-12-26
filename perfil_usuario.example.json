@@ -1,0 +1,13 @@
+{
+  "rotina": "Acordo cedo, trabalho em horário comercial e reservo a noite para estudos e atividades pessoais.",
+  "horarios_foco": "Manhã (08:30 às 11:30) para tarefas complexas e urgentes.",
+  "turnos_preferidos": {
+    "Trabalho": "Manhã",
+    "Finanças": "Manhã",
+    "Casa": "Tarde",
+    "Estudos": "Noite",
+    "Saúde": "Manhã",
+    "Pessoal": "Noite"
+  },
+  "observacoes": "Evitar sobrecarregar a noite com tarefas de alta prioridade, a menos que eu peça explicitamente."
+}
